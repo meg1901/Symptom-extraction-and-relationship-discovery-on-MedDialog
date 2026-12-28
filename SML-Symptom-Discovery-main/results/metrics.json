@@ -1,0 +1,425 @@
+{
+  "dataset": "OpenMed/MedDialog",
+  "dialogues": 24000,
+  "train_dialogues": 20000,
+  "val_dialogues": 4000,
+  "patient_words_mean": 92.150708,
+  "patient_words_median": 78.0,
+  "sentences": 177648,
+  "lexicon_symptoms": 96,
+  "lexicon_surfaces": 439,
+  "dialogues_with_symptom": 12340,
+  "dialogues_with_symptom_rate": 0.514167,
+  "mean_symptoms_when_present": 1.666694,
+  "assertion_counts": {
+    "affirmed": 32406,
+    "negated": 1422,
+    "other": 524,
+    "uncertain": 125,
+    "historical": 65
+  },
+  "graph_nodes": 73,
+  "graph_edges": 222,
+  "modularity": 0.397336,
+  "system_agreement": {
+    "nmi": 0.55788,
+    "ari": 0.319319,
+    "purity": 0.538462,
+    "n": 65
+  },
+  "syndrome_agreement": {
+    "nmi": 0.601739,
+    "ari": 0.388037,
+    "purity": 0.6,
+    "n": 65
+  },
+  "expansion_document": [
+    {
+      "method": "npmi",
+      "trials": 71,
+      "mrr": 0.40487,
+      "recall@5": 0.521127,
+      "recall@10": 0.605634
+    },
+    {
+      "method": "jaccard",
+      "trials": 71,
+      "mrr": 0.325762,
+      "recall@5": 0.408451,
+      "recall@10": 0.507042
+    },
+    {
+      "method": "lift",
+      "trials": 71,
+      "mrr": 0.44164,
+      "recall@5": 0.549296,
+      "recall@10": 0.619718
+    },
+    {
+      "method": "chi2",
+      "trials": 71,
+      "mrr": 0.363923,
+      "recall@5": 0.507042,
+      "recall@10": 0.56338
+    },
+    {
+      "method": "ppr",
+      "trials": 71,
+      "mrr": 0.248223,
+      "recall@5": 0.380282,
+      "recall@10": 0.478873
+    }
+  ],
+  "expansion_document_chance": {
+    "5": 0.077236,
+    "10": 0.154472
+  },
+  "expansion_sentence": [
+    {
+      "method": "npmi",
+      "trials": 74,
+      "mrr": 0.357049,
+      "recall@5": 0.445946,
+      "recall@10": 0.567568
+    },
+    {
+      "method": "jaccard",
+      "trials": 74,
+      "mrr": 0.319036,
+      "recall@5": 0.405405,
+      "recall@10": 0.472973
+    },
+    {
+      "method": "lift",
+      "trials": 74,
+      "mrr": 0.387765,
+      "recall@5": 0.459459,
+      "recall@10": 0.608108
+    },
+    {
+      "method": "chi2",
+      "trials": 74,
+      "mrr": 0.304194,
+      "recall@5": 0.405405,
+      "recall@10": 0.527027
+    },
+    {
+      "method": "ppr",
+      "trials": 74,
+      "mrr": 0.170587,
+      "recall@5": 0.297297,
+      "recall@10": 0.405405
+    }
+  ],
+  "expansion_sentence_chance": {
+    "5": 0.072848,
+    "10": 0.145696
+  },
+  "expansion_syndrome": [
+    {
+      "method": "npmi",
+      "trials": 71,
+      "mrr": 0.42504,
+      "recall@5": 0.521127,
+      "recall@10": 0.690141
+    },
+    {
+      "method": "jaccard",
+      "trials": 71,
+      "mrr": 0.35917,
+      "recall@5": 0.422535,
+      "recall@10": 0.521127
+    },
+    {
+      "method": "lift",
+      "trials": 71,
+      "mrr": 0.502732,
+      "recall@5": 0.619718,
+      "recall@10": 0.71831
+    },
+    {
+      "method": "chi2",
+      "trials": 71,
+      "mrr": 0.386246,
+      "recall@5": 0.507042,
+      "recall@10": 0.633803
+    },
+    {
+      "method": "ppr",
+      "trials": 71,
+      "mrr": 0.251777,
+      "recall@5": 0.352113,
+      "recall@10": 0.464789
+    }
+  ],
+  "expansion_syndrome_chance": {
+    "5": 0.081339,
+    "10": 0.162678
+  },
+  "patient_vs_combined_edge_jaccard": 0.509434,
+  "combined_expansion": [
+    {
+      "method": "npmi",
+      "trials": 78,
+      "mrr": 0.42909,
+      "recall@5": 0.576923,
+      "recall@10": 0.666667
+    },
+    {
+      "method": "jaccard",
+      "trials": 78,
+      "mrr": 0.33952,
+      "recall@5": 0.423077,
+      "recall@10": 0.564103
+    },
+    {
+      "method": "lift",
+      "trials": 78,
+      "mrr": 0.491253,
+      "recall@5": 0.628205,
+      "recall@10": 0.705128
+    },
+    {
+      "method": "chi2",
+      "trials": 78,
+      "mrr": 0.339296,
+      "recall@5": 0.538462,
+      "recall@10": 0.628205
+    },
+    {
+      "method": "ppr",
+      "trials": 78,
+      "mrr": 0.268749,
+      "recall@5": 0.397436,
+      "recall@10": 0.525641
+    }
+  ],
+  "extraction": [
+    {
+      "precision": 0.893443,
+      "recall": 0.694268,
+      "f1": 0.781362,
+      "exact_match": 0.57,
+      "tp": 109,
+      "fp": 13,
+      "fn": 48,
+      "n": 100,
+      "model": "lexicon",
+      "macro_f1": 0.615841,
+      "f1_ci_low": 0.722887,
+      "f1_ci_high": 0.833347
+    },
+    {
+      "precision": 0.954128,
+      "recall": 0.66242,
+      "f1": 0.781955,
+      "exact_match": 0.57,
+      "tp": 104,
+      "fp": 5,
+      "fn": 53,
+      "n": 100,
+      "model": "context",
+      "macro_f1": 0.596267,
+      "f1_ci_low": 0.725072,
+      "f1_ci_high": 0.829648
+    },
+    {
+      "precision": 0.971429,
+      "recall": 0.216561,
+      "f1": 0.354167,
+      "exact_match": 0.31,
+      "tp": 34,
+      "fp": 1,
+      "fn": 123,
+      "n": 100,
+      "model": "triggered",
+      "macro_f1": 0.206245,
+      "f1_ci_low": 0.256969,
+      "f1_ci_high": 0.447934
+    },
+    {
+      "precision": 0.901786,
+      "recall": 0.643312,
+      "f1": 0.750929,
+      "exact_match": 0.55,
+      "tp": 101,
+      "fp": 11,
+      "fn": 56,
+      "n": 100,
+      "model": "logreg",
+      "macro_f1": 0.535381,
+      "f1_ci_low": 0.687245,
+      "f1_ci_high": 0.807276
+    },
+    {
+      "precision": 0.912281,
+      "recall": 0.66242,
+      "f1": 0.767528,
+      "exact_match": 0.56,
+      "tp": 104,
+      "fp": 10,
+      "fn": 53,
+      "n": 100,
+      "model": "svm",
+      "macro_f1": 0.563542,
+      "f1_ci_low": 0.705882,
+      "f1_ci_high": 0.819195
+    },
+    {
+      "precision": 0.905983,
+      "recall": 0.675159,
+      "f1": 0.773723,
+      "exact_match": 0.57,
+      "tp": 106,
+      "fp": 11,
+      "fn": 51,
+      "n": 100,
+      "model": "hybrid_svm",
+      "macro_f1": 0.589404,
+      "f1_ci_low": 0.712641,
+      "f1_ci_high": 0.825506
+    }
+  ],
+  "pattern_count": 35,
+  "pattern_precision": 0.828571,
+  "top_symptoms": [
+    {
+      "symptom": "abdominal pain",
+      "dialogues": 1225
+    },
+    {
+      "symptom": "back pain",
+      "dialogues": 1158
+    },
+    {
+      "symptom": "fever",
+      "dialogues": 1063
+    },
+    {
+      "symptom": "cough",
+      "dialogues": 1061
+    },
+    {
+      "symptom": "headache",
+      "dialogues": 846
+    },
+    {
+      "symptom": "itching",
+      "dialogues": 828
+    },
+    {
+      "symptom": "dizziness",
+      "dialogues": 755
+    },
+    {
+      "symptom": "vomiting",
+      "dialogues": 711
+    },
+    {
+      "symptom": "lump",
+      "dialogues": 689
+    },
+    {
+      "symptom": "numbness",
+      "dialogues": 681
+    },
+    {
+      "symptom": "chest pain",
+      "dialogues": 657
+    },
+    {
+      "symptom": "fatigue",
+      "dialogues": 622
+    },
+    {
+      "symptom": "rash",
+      "dialogues": 617
+    },
+    {
+      "symptom": "anxiety",
+      "dialogues": 607
+    },
+    {
+      "symptom": "shortness of breath",
+      "dialogues": 596
+    }
+  ],
+  "ml": {
+    "svm_labels": [
+      "abdominal pain",
+      "acne",
+      "ankle pain",
+      "anxiety",
+      "arm pain",
+      "back pain",
+      "bloating",
+      "blurred vision",
+      "body aches",
+      "bruising",
+      "chest congestion",
+      "chest pain",
+      "chills",
+      "confusion",
+      "constipation",
+      "cough",
+      "depressed mood",
+      "diarrhea",
+      "dizziness",
+      "ear pain",
+      "fainting",
+      "fatigue",
+      "fever",
+      "foot pain",
+      "gum pain",
+      "hair loss",
+      "hand pain",
+      "headache",
+      "heartburn",
+      "hematuria",
+      "hip pain",
+      "insomnia",
+      "itching",
+      "jaundice",
+      "jaw pain",
+      "joint pain",
+      "knee pain",
+      "leg pain",
+      "leg swelling",
+      "loss of appetite",
+      "lump",
+      "memory loss",
+      "migraine",
+      "muscle pain",
+      "nasal congestion",
+      "nausea",
+      "neck pain",
+      "night sweats",
+      "numbness",
+      "palpitations",
+      "rash",
+      "rib pain",
+      "runny nose",
+      "seizure",
+      "shortness of breath",
+      "shoulder pain",
+      "sneezing",
+      "sore throat",
+      "swollen lymph nodes",
+      "testicular pain",
+      "tinnitus",
+      "toothache",
+      "tremor",
+      "unspecified pain",
+      "urinary frequency",
+      "vomiting",
+      "weakness",
+      "weight loss",
+      "wheezing"
+    ],
+    "svm_threshold": 0.1,
+    "svm_silver_f1": 0.925267,
+    "logreg_threshold": 0.7,
+    "logreg_silver_f1": 0.878827,
+    "logreg_labels": 69
+  }
+}

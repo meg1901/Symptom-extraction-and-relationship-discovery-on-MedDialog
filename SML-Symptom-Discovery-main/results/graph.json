@@ -1,0 +1,2293 @@
+{
+  "nodes": [
+    {
+      "id": "abdominal pain",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 1225,
+      "cluster": 2
+    },
+    {
+      "id": "acne",
+      "system": "dermatological",
+      "syndrome": "derm",
+      "df": 346,
+      "cluster": 5
+    },
+    {
+      "id": "ankle pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 37,
+      "cluster": null
+    },
+    {
+      "id": "anxiety",
+      "system": "psychiatric",
+      "syndrome": "mood",
+      "df": 607,
+      "cluster": 4
+    },
+    {
+      "id": "arm pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 117,
+      "cluster": 3
+    },
+    {
+      "id": "back pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 1158,
+      "cluster": 3
+    },
+    {
+      "id": "bloating",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 187,
+      "cluster": 2
+    },
+    {
+      "id": "blood in stool",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 40,
+      "cluster": 2
+    },
+    {
+      "id": "blurred vision",
+      "system": "ophthalmologic",
+      "syndrome": "neuro",
+      "df": 59,
+      "cluster": 1
+    },
+    {
+      "id": "body aches",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 101,
+      "cluster": 0
+    },
+    {
+      "id": "bruising",
+      "system": "dermatological",
+      "syndrome": "derm",
+      "df": 335,
+      "cluster": 6
+    },
+    {
+      "id": "chest congestion",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 42,
+      "cluster": 0
+    },
+    {
+      "id": "chest pain",
+      "system": "cardiovascular",
+      "syndrome": "cardiopulmonary",
+      "df": 657,
+      "cluster": 4
+    },
+    {
+      "id": "chills",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 186,
+      "cluster": 0
+    },
+    {
+      "id": "confusion",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 267,
+      "cluster": 1
+    },
+    {
+      "id": "constipation",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 259,
+      "cluster": 2
+    },
+    {
+      "id": "cough",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 1061,
+      "cluster": 0
+    },
+    {
+      "id": "depressed mood",
+      "system": "psychiatric",
+      "syndrome": "mood",
+      "df": 367,
+      "cluster": 4
+    },
+    {
+      "id": "diarrhea",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 386,
+      "cluster": 2
+    },
+    {
+      "id": "dizziness",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 755,
+      "cluster": 1
+    },
+    {
+      "id": "ear pain",
+      "system": "ent",
+      "syndrome": "uri",
+      "df": 70,
+      "cluster": 0
+    },
+    {
+      "id": "eye pain",
+      "system": "ophthalmologic",
+      "syndrome": "neuro",
+      "df": 30,
+      "cluster": 1
+    },
+    {
+      "id": "fainting",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 148,
+      "cluster": 1
+    },
+    {
+      "id": "fatigue",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 622,
+      "cluster": 1
+    },
+    {
+      "id": "fever",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 1063,
+      "cluster": 0
+    },
+    {
+      "id": "foot pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 65,
+      "cluster": null
+    },
+    {
+      "id": "gum pain",
+      "system": "ent",
+      "syndrome": "pain",
+      "df": 64,
+      "cluster": null
+    },
+    {
+      "id": "hair loss",
+      "system": "dermatological",
+      "syndrome": "systemic",
+      "df": 141,
+      "cluster": 1
+    },
+    {
+      "id": "hand pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 68,
+      "cluster": 3
+    },
+    {
+      "id": "headache",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 846,
+      "cluster": 1
+    },
+    {
+      "id": "heartburn",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 114,
+      "cluster": 4
+    },
+    {
+      "id": "hematuria",
+      "system": "genitourinary",
+      "syndrome": "urinary",
+      "df": 66,
+      "cluster": 3
+    },
+    {
+      "id": "hip pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 85,
+      "cluster": 3
+    },
+    {
+      "id": "insomnia",
+      "system": "psychiatric",
+      "syndrome": "mood",
+      "df": 152,
+      "cluster": 4
+    },
+    {
+      "id": "itching",
+      "system": "dermatological",
+      "syndrome": "derm",
+      "df": 828,
+      "cluster": 5
+    },
+    {
+      "id": "jaundice",
+      "system": "dermatological",
+      "syndrome": "systemic",
+      "df": 102,
+      "cluster": null
+    },
+    {
+      "id": "jaw pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 49,
+      "cluster": null
+    },
+    {
+      "id": "joint pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 107,
+      "cluster": 1
+    },
+    {
+      "id": "knee pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 139,
+      "cluster": 2
+    },
+    {
+      "id": "leg pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 202,
+      "cluster": 3
+    },
+    {
+      "id": "leg swelling",
+      "system": "cardiovascular",
+      "syndrome": "cardiopulmonary",
+      "df": 58,
+      "cluster": null
+    },
+    {
+      "id": "loss of appetite",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 130,
+      "cluster": 0
+    },
+    {
+      "id": "lump",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 689,
+      "cluster": 6
+    },
+    {
+      "id": "memory loss",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 93,
+      "cluster": 1
+    },
+    {
+      "id": "migraine",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 97,
+      "cluster": 1
+    },
+    {
+      "id": "muscle pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 82,
+      "cluster": 1
+    },
+    {
+      "id": "nasal congestion",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 93,
+      "cluster": 0
+    },
+    {
+      "id": "nausea",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 497,
+      "cluster": 2
+    },
+    {
+      "id": "neck pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 201,
+      "cluster": 3
+    },
+    {
+      "id": "night sweats",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 43,
+      "cluster": 0
+    },
+    {
+      "id": "numbness",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 681,
+      "cluster": 3
+    },
+    {
+      "id": "palpitations",
+      "system": "cardiovascular",
+      "syndrome": "cardiopulmonary",
+      "df": 207,
+      "cluster": 4
+    },
+    {
+      "id": "pelvic pain",
+      "system": "genitourinary",
+      "syndrome": "pain",
+      "df": 32,
+      "cluster": 3
+    },
+    {
+      "id": "rash",
+      "system": "dermatological",
+      "syndrome": "derm",
+      "df": 617,
+      "cluster": 5
+    },
+    {
+      "id": "rib pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 78,
+      "cluster": 0
+    },
+    {
+      "id": "runny nose",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 143,
+      "cluster": 0
+    },
+    {
+      "id": "seizure",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 181,
+      "cluster": 1
+    },
+    {
+      "id": "shortness of breath",
+      "system": "respiratory",
+      "syndrome": "cardiopulmonary",
+      "df": 596,
+      "cluster": 4
+    },
+    {
+      "id": "shoulder pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 131,
+      "cluster": 3
+    },
+    {
+      "id": "sneezing",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 180,
+      "cluster": 0
+    },
+    {
+      "id": "sore throat",
+      "system": "respiratory",
+      "syndrome": "uri",
+      "df": 219,
+      "cluster": 0
+    },
+    {
+      "id": "swollen lymph nodes",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 80,
+      "cluster": 0
+    },
+    {
+      "id": "testicular pain",
+      "system": "genitourinary",
+      "syndrome": "pain",
+      "df": 55,
+      "cluster": 2
+    },
+    {
+      "id": "tinnitus",
+      "system": "ent",
+      "syndrome": "neuro",
+      "df": 33,
+      "cluster": 1
+    },
+    {
+      "id": "toothache",
+      "system": "ent",
+      "syndrome": "pain",
+      "df": 108,
+      "cluster": null
+    },
+    {
+      "id": "tremor",
+      "system": "neurological",
+      "syndrome": "neuro",
+      "df": 67,
+      "cluster": 4
+    },
+    {
+      "id": "unspecified pain",
+      "system": "constitutional",
+      "syndrome": "pain",
+      "df": 347,
+      "cluster": 2
+    },
+    {
+      "id": "urinary frequency",
+      "system": "genitourinary",
+      "syndrome": "urinary",
+      "df": 83,
+      "cluster": 3
+    },
+    {
+      "id": "vomiting",
+      "system": "gastrointestinal",
+      "syndrome": "gi",
+      "df": 711,
+      "cluster": 2
+    },
+    {
+      "id": "weakness",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 283,
+      "cluster": 0
+    },
+    {
+      "id": "weight loss",
+      "system": "constitutional",
+      "syndrome": "systemic",
+      "df": 122,
+      "cluster": 2
+    },
+    {
+      "id": "wheezing",
+      "system": "respiratory",
+      "syndrome": "cardiopulmonary",
+      "df": 98,
+      "cluster": 0
+    },
+    {
+      "id": "wrist pain",
+      "system": "musculoskeletal",
+      "syndrome": "pain",
+      "df": 32,
+      "cluster": null
+    }
+  ],
+  "links": [
+    {
+      "source": "abdominal pain",
+      "target": "nausea",
+      "npmi": 0.299359,
+      "jaccard": 0.076923,
+      "lift": 4.848684,
+      "n_ij": 123
+    },
+    {
+      "source": "abdominal pain",
+      "target": "bloating",
+      "npmi": 0.295735,
+      "jaccard": 0.042066,
+      "lift": 5.971843,
+      "n_ij": 57
+    },
+    {
+      "source": "abdominal pain",
+      "target": "diarrhea",
+      "npmi": 0.261677,
+      "jaccard": 0.056393,
+      "lift": 4.365021,
+      "n_ij": 86
+    },
+    {
+      "source": "abdominal pain",
+      "target": "vomiting",
+      "npmi": 0.242682,
+      "jaccard": 0.071389,
+      "lift": 3.554637,
+      "n_ij": 129
+    },
+    {
+      "source": "abdominal pain",
+      "target": "loss of appetite",
+      "npmi": 0.237658,
+      "jaccard": 0.024187,
+      "lift": 4.822606,
+      "n_ij": 32
+    },
+    {
+      "source": "abdominal pain",
+      "target": "constipation",
+      "npmi": 0.219388,
+      "jaccard": 0.03559,
+      "lift": 3.857852,
+      "n_ij": 51
+    },
+    {
+      "source": "abdominal pain",
+      "target": "blood in stool",
+      "npmi": 0.188051,
+      "jaccard": 0.007166,
+      "lift": 4.408163,
+      "n_ij": 9
+    },
+    {
+      "source": "abdominal pain",
+      "target": "testicular pain",
+      "npmi": 0.177639,
+      "jaccard": 0.008668,
+      "lift": 3.918367,
+      "n_ij": 11
+    },
+    {
+      "source": "abdominal pain",
+      "target": "urinary frequency",
+      "npmi": 0.171369,
+      "jaccard": 0.011601,
+      "lift": 3.540693,
+      "n_ij": 15
+    },
+    {
+      "source": "abdominal pain",
+      "target": "hematuria",
+      "npmi": 0.167133,
+      "jaccard": 0.009382,
+      "lift": 3.562152,
+      "n_ij": 12
+    },
+    {
+      "source": "abdominal pain",
+      "target": "weight loss",
+      "npmi": 0.138475,
+      "jaccard": 0.012782,
+      "lift": 2.73001,
+      "n_ij": 17
+    },
+    {
+      "source": "abdominal pain",
+      "target": "unspecified pain",
+      "npmi": 0.122909,
+      "jaccard": 0.02544,
+      "lift": 2.201964,
+      "n_ij": 39
+    },
+    {
+      "source": "abdominal pain",
+      "target": "chills",
+      "npmi": 0.112748,
+      "jaccard": 0.015108,
+      "lift": 2.211982,
+      "n_ij": 21
+    },
+    {
+      "source": "abdominal pain",
+      "target": "headache",
+      "npmi": 0.10321,
+      "jaccard": 0.039137,
+      "lift": 1.80634,
+      "n_ij": 78
+    },
+    {
+      "source": "acne",
+      "target": "itching",
+      "npmi": 0.159574,
+      "jaccard": 0.029825,
+      "lift": 2.848287,
+      "n_ij": 34
+    },
+    {
+      "source": "acne",
+      "target": "rash",
+      "npmi": 0.121998,
+      "jaccard": 0.022293,
+      "lift": 2.360855,
+      "n_ij": 21
+    },
+    {
+      "source": "anxiety",
+      "target": "depressed mood",
+      "npmi": 0.514606,
+      "jaccard": 0.159524,
+      "lift": 14.436479,
+      "n_ij": 134
+    },
+    {
+      "source": "anxiety",
+      "target": "palpitations",
+      "npmi": 0.322984,
+      "jaccard": 0.05304,
+      "lift": 7.83134,
+      "n_ij": 41
+    },
+    {
+      "source": "anxiety",
+      "target": "insomnia",
+      "npmi": 0.26513,
+      "jaccard": 0.032653,
+      "lift": 6.242955,
+      "n_ij": 24
+    },
+    {
+      "source": "anxiety",
+      "target": "chest pain",
+      "npmi": 0.203988,
+      "jaccard": 0.047225,
+      "lift": 3.430299,
+      "n_ij": 57
+    },
+    {
+      "source": "anxiety",
+      "target": "tremor",
+      "npmi": 0.193849,
+      "jaccard": 0.012012,
+      "lift": 4.721041,
+      "n_ij": 8
+    },
+    {
+      "source": "anxiety",
+      "target": "dizziness",
+      "npmi": 0.17753,
+      "jaccard": 0.042879,
+      "lift": 2.932673,
+      "n_ij": 56
+    },
+    {
+      "source": "anxiety",
+      "target": "fatigue",
+      "npmi": 0.17148,
+      "jaccard": 0.038884,
+      "lift": 2.924085,
+      "n_ij": 46
+    },
+    {
+      "source": "anxiety",
+      "target": "heartburn",
+      "npmi": 0.159788,
+      "jaccard": 0.014065,
+      "lift": 3.468308,
+      "n_ij": 10
+    },
+    {
+      "source": "anxiety",
+      "target": "shortness of breath",
+      "npmi": 0.152561,
+      "jaccard": 0.034394,
+      "lift": 2.653605,
+      "n_ij": 40
+    },
+    {
+      "source": "anxiety",
+      "target": "fainting",
+      "npmi": 0.140215,
+      "jaccard": 0.014785,
+      "lift": 2.938688,
+      "n_ij": 11
+    },
+    {
+      "source": "anxiety",
+      "target": "numbness",
+      "npmi": 0.122717,
+      "jaccard": 0.0304,
+      "lift": 2.206272,
+      "n_ij": 38
+    },
+    {
+      "source": "anxiety",
+      "target": "nausea",
+      "npmi": 0.112597,
+      "jaccard": 0.02507,
+      "lift": 2.147978,
+      "n_ij": 27
+    },
+    {
+      "source": "arm pain",
+      "target": "shoulder pain",
+      "npmi": 0.353455,
+      "jaccard": 0.042017,
+      "lift": 15.658642,
+      "n_ij": 10
+    },
+    {
+      "source": "arm pain",
+      "target": "numbness",
+      "npmi": 0.261968,
+      "jaccard": 0.027027,
+      "lift": 6.325539,
+      "n_ij": 21
+    },
+    {
+      "source": "arm pain",
+      "target": "chest pain",
+      "npmi": 0.173776,
+      "jaccard": 0.015748,
+      "lift": 3.746634,
+      "n_ij": 12
+    },
+    {
+      "source": "back pain",
+      "target": "hip pain",
+      "npmi": 0.214685,
+      "jaccard": 0.015523,
+      "lift": 4.632734,
+      "n_ij": 19
+    },
+    {
+      "source": "back pain",
+      "target": "pelvic pain",
+      "npmi": 0.20547,
+      "jaccard": 0.006768,
+      "lift": 5.181347,
+      "n_ij": 8
+    },
+    {
+      "source": "back pain",
+      "target": "hematuria",
+      "npmi": 0.187034,
+      "jaccard": 0.010735,
+      "lift": 4.082274,
+      "n_ij": 13
+    },
+    {
+      "source": "back pain",
+      "target": "neck pain",
+      "npmi": 0.180329,
+      "jaccard": 0.024115,
+      "lift": 3.299564,
+      "n_ij": 32
+    },
+    {
+      "source": "back pain",
+      "target": "urinary frequency",
+      "npmi": 0.15656,
+      "jaccard": 0.010586,
+      "lift": 3.246145,
+      "n_ij": 13
+    },
+    {
+      "source": "back pain",
+      "target": "leg pain",
+      "npmi": 0.143707,
+      "jaccard": 0.01949,
+      "lift": 2.667624,
+      "n_ij": 26
+    },
+    {
+      "source": "back pain",
+      "target": "muscle pain",
+      "npmi": 0.133006,
+      "jaccard": 0.00895,
+      "lift": 2.780235,
+      "n_ij": 11
+    },
+    {
+      "source": "back pain",
+      "target": "hand pain",
+      "npmi": 0.127916,
+      "jaccard": 0.007395,
+      "lift": 2.743066,
+      "n_ij": 9
+    },
+    {
+      "source": "back pain",
+      "target": "bloating",
+      "npmi": 0.112267,
+      "jaccard": 0.015094,
+      "lift": 2.216619,
+      "n_ij": 20
+    },
+    {
+      "source": "back pain",
+      "target": "nausea",
+      "npmi": 0.111668,
+      "jaccard": 0.029869,
+      "lift": 2.001647,
+      "n_ij": 48
+    },
+    {
+      "source": "back pain",
+      "target": "body aches",
+      "npmi": 0.105898,
+      "jaccard": 0.008814,
+      "lift": 2.257221,
+      "n_ij": 11
+    },
+    {
+      "source": "bloating",
+      "target": "constipation",
+      "npmi": 0.283112,
+      "jaccard": 0.037209,
+      "lift": 7.928479,
+      "n_ij": 16
+    },
+    {
+      "source": "bloating",
+      "target": "nausea",
+      "npmi": 0.231569,
+      "jaccard": 0.03012,
+      "lift": 5.164678,
+      "n_ij": 20
+    },
+    {
+      "source": "bloating",
+      "target": "diarrhea",
+      "npmi": 0.217805,
+      "jaccard": 0.026882,
+      "lift": 4.987393,
+      "n_ij": 15
+    },
+    {
+      "source": "bloating",
+      "target": "fatigue",
+      "npmi": 0.173038,
+      "jaccard": 0.021465,
+      "lift": 3.507746,
+      "n_ij": 17
+    },
+    {
+      "source": "bloating",
+      "target": "unspecified pain",
+      "npmi": 0.135494,
+      "jaccard": 0.015209,
+      "lift": 2.958899,
+      "n_ij": 8
+    },
+    {
+      "source": "bloating",
+      "target": "headache",
+      "npmi": 0.111447,
+      "jaccard": 0.014735,
+      "lift": 2.275572,
+      "n_ij": 15
+    },
+    {
+      "source": "bloating",
+      "target": "vomiting",
+      "npmi": 0.10169,
+      "jaccard": 0.013544,
+      "lift": 2.166114,
+      "n_ij": 12
+    },
+    {
+      "source": "blood in stool",
+      "target": "diarrhea",
+      "npmi": 0.314816,
+      "jaccard": 0.019139,
+      "lift": 12.435233,
+      "n_ij": 8
+    },
+    {
+      "source": "blurred vision",
+      "target": "dizziness",
+      "npmi": 0.34455,
+      "jaccard": 0.026482,
+      "lift": 11.314401,
+      "n_ij": 21
+    },
+    {
+      "source": "blurred vision",
+      "target": "headache",
+      "npmi": 0.337223,
+      "jaccard": 0.024915,
+      "lift": 10.578194,
+      "n_ij": 22
+    },
+    {
+      "source": "blurred vision",
+      "target": "fatigue",
+      "npmi": 0.271052,
+      "jaccard": 0.017937,
+      "lift": 7.847839,
+      "n_ij": 12
+    },
+    {
+      "source": "body aches",
+      "target": "chills",
+      "npmi": 0.400256,
+      "jaccard": 0.055147,
+      "lift": 19.163207,
+      "n_ij": 15
+    },
+    {
+      "source": "body aches",
+      "target": "sore throat",
+      "npmi": 0.351897,
+      "jaccard": 0.042345,
+      "lift": 14.10552,
+      "n_ij": 13
+    },
+    {
+      "source": "body aches",
+      "target": "fever",
+      "npmi": 0.347666,
+      "jaccard": 0.036509,
+      "lift": 9.165169,
+      "n_ij": 41
+    },
+    {
+      "source": "body aches",
+      "target": "headache",
+      "npmi": 0.344012,
+      "jaccard": 0.03724,
+      "lift": 9.549891,
+      "n_ij": 34
+    },
+    {
+      "source": "body aches",
+      "target": "fatigue",
+      "npmi": 0.277564,
+      "jaccard": 0.026989,
+      "lift": 7.258604,
+      "n_ij": 19
+    },
+    {
+      "source": "body aches",
+      "target": "weakness",
+      "npmi": 0.237896,
+      "jaccard": 0.021277,
+      "lift": 6.71728,
+      "n_ij": 8
+    },
+    {
+      "source": "body aches",
+      "target": "cough",
+      "npmi": 0.193747,
+      "jaccard": 0.015734,
+      "lift": 4.031317,
+      "n_ij": 18
+    },
+    {
+      "source": "body aches",
+      "target": "vomiting",
+      "npmi": 0.169345,
+      "jaccard": 0.013733,
+      "lift": 3.676317,
+      "n_ij": 11
+    },
+    {
+      "source": "body aches",
+      "target": "nausea",
+      "npmi": 0.167559,
+      "jaccard": 0.013559,
+      "lift": 3.82493,
+      "n_ij": 8
+    },
+    {
+      "source": "bruising",
+      "target": "lump",
+      "npmi": 0.258687,
+      "jaccard": 0.04918,
+      "lift": 4.99101,
+      "n_ij": 48
+    },
+    {
+      "source": "chest congestion",
+      "target": "cough",
+      "npmi": 0.370486,
+      "jaccard": 0.022243,
+      "lift": 12.925811,
+      "n_ij": 24
+    },
+    {
+      "source": "chest congestion",
+      "target": "fever",
+      "npmi": 0.199847,
+      "jaccard": 0.008212,
+      "lift": 4.838059,
+      "n_ij": 9
+    },
+    {
+      "source": "chest pain",
+      "target": "shortness of breath",
+      "npmi": 0.361165,
+      "jaccard": 0.099123,
+      "lift": 6.925929,
+      "n_ij": 113
+    },
+    {
+      "source": "chest pain",
+      "target": "palpitations",
+      "npmi": 0.28435,
+      "jaccard": 0.043478,
+      "lift": 6.352988,
+      "n_ij": 36
+    },
+    {
+      "source": "chest pain",
+      "target": "heartburn",
+      "npmi": 0.262008,
+      "jaccard": 0.026631,
+      "lift": 6.408716,
+      "n_ij": 20
+    },
+    {
+      "source": "chest pain",
+      "target": "tremor",
+      "npmi": 0.20164,
+      "jaccard": 0.012587,
+      "lift": 4.906972,
+      "n_ij": 9
+    },
+    {
+      "source": "chest pain",
+      "target": "cough",
+      "npmi": 0.161754,
+      "jaccard": 0.045012,
+      "lift": 2.547782,
+      "n_ij": 74
+    },
+    {
+      "source": "chest pain",
+      "target": "dizziness",
+      "npmi": 0.161017,
+      "jaccard": 0.040531,
+      "lift": 2.661103,
+      "n_ij": 55
+    },
+    {
+      "source": "chest pain",
+      "target": "fainting",
+      "npmi": 0.116083,
+      "jaccard": 0.012579,
+      "lift": 2.468222,
+      "n_ij": 10
+    },
+    {
+      "source": "chest pain",
+      "target": "numbness",
+      "npmi": 0.114932,
+      "jaccard": 0.030023,
+      "lift": 2.092008,
+      "n_ij": 39
+    },
+    {
+      "source": "chest pain",
+      "target": "sore throat",
+      "npmi": 0.102914,
+      "jaccard": 0.015064,
+      "lift": 2.168429,
+      "n_ij": 13
+    },
+    {
+      "source": "chills",
+      "target": "fever",
+      "npmi": 0.369886,
+      "jaccard": 0.060272,
+      "lift": 8.618335,
+      "n_ij": 71
+    },
+    {
+      "source": "chills",
+      "target": "loss of appetite",
+      "npmi": 0.277585,
+      "jaccard": 0.029316,
+      "lift": 8.933002,
+      "n_ij": 9
+    },
+    {
+      "source": "chills",
+      "target": "weakness",
+      "npmi": 0.236617,
+      "jaccard": 0.028509,
+      "lift": 5.927277,
+      "n_ij": 13
+    },
+    {
+      "source": "chills",
+      "target": "fatigue",
+      "npmi": 0.224827,
+      "jaccard": 0.029299,
+      "lift": 4.771289,
+      "n_ij": 23
+    },
+    {
+      "source": "chills",
+      "target": "sore throat",
+      "npmi": 0.211472,
+      "jaccard": 0.022727,
+      "lift": 5.302696,
+      "n_ij": 9
+    },
+    {
+      "source": "chills",
+      "target": "headache",
+      "npmi": 0.208452,
+      "jaccard": 0.026866,
+      "lift": 4.118051,
+      "n_ij": 27
+    },
+    {
+      "source": "chills",
+      "target": "nausea",
+      "npmi": 0.194724,
+      "jaccard": 0.023988,
+      "lift": 4.153956,
+      "n_ij": 16
+    },
+    {
+      "source": "chills",
+      "target": "diarrhea",
+      "npmi": 0.139626,
+      "jaccard": 0.015986,
+      "lift": 3.008524,
+      "n_ij": 9
+    },
+    {
+      "source": "chills",
+      "target": "dizziness",
+      "npmi": 0.13755,
+      "jaccard": 0.017297,
+      "lift": 2.734458,
+      "n_ij": 16
+    },
+    {
+      "source": "chills",
+      "target": "cough",
+      "npmi": 0.117279,
+      "jaccard": 0.015472,
+      "lift": 2.310662,
+      "n_ij": 19
+    },
+    {
+      "source": "chills",
+      "target": "vomiting",
+      "npmi": 0.102395,
+      "jaccard": 0.013559,
+      "lift": 2.17776,
+      "n_ij": 12
+    },
+    {
+      "source": "confusion",
+      "target": "memory loss",
+      "npmi": 0.274217,
+      "jaccard": 0.025641,
+      "lift": 8.698804,
+      "n_ij": 9
+    },
+    {
+      "source": "confusion",
+      "target": "dizziness",
+      "npmi": 0.165493,
+      "jaccard": 0.026104,
+      "lift": 3.095468,
+      "n_ij": 26
+    },
+    {
+      "source": "constipation",
+      "target": "diarrhea",
+      "npmi": 0.534416,
+      "jaccard": 0.151786,
+      "lift": 20.405305,
+      "n_ij": 85
+    },
+    {
+      "source": "constipation",
+      "target": "nausea",
+      "npmi": 0.201784,
+      "jaccard": 0.029973,
+      "lift": 4.101831,
+      "n_ij": 22
+    },
+    {
+      "source": "cough",
+      "target": "runny nose",
+      "npmi": 0.401402,
+      "jaccard": 0.058927,
+      "lift": 10.598261,
+      "n_ij": 67
+    },
+    {
+      "source": "cough",
+      "target": "wheezing",
+      "npmi": 0.400667,
+      "jaccard": 0.046029,
+      "lift": 11.771721,
+      "n_ij": 51
+    },
+    {
+      "source": "cough",
+      "target": "sneezing",
+      "npmi": 0.379153,
+      "jaccard": 0.061591,
+      "lift": 9.048068,
+      "n_ij": 72
+    },
+    {
+      "source": "cough",
+      "target": "nasal congestion",
+      "npmi": 0.339335,
+      "jaccard": 0.033124,
+      "lift": 8.999422,
+      "n_ij": 37
+    },
+    {
+      "source": "cough",
+      "target": "fever",
+      "npmi": 0.310611,
+      "jaccard": 0.107404,
+      "lift": 4.383589,
+      "n_ij": 206
+    },
+    {
+      "source": "cough",
+      "target": "sore throat",
+      "npmi": 0.304452,
+      "jaccard": 0.04918,
+      "lift": 6.197307,
+      "n_ij": 60
+    },
+    {
+      "source": "cough",
+      "target": "shortness of breath",
+      "npmi": 0.252322,
+      "jaccard": 0.066967,
+      "lift": 3.947144,
+      "n_ij": 104
+    },
+    {
+      "source": "cough",
+      "target": "rib pain",
+      "npmi": 0.176454,
+      "jaccard": 0.011545,
+      "lift": 3.770028,
+      "n_ij": 13
+    },
+    {
+      "source": "cough",
+      "target": "ear pain",
+      "npmi": 0.1507,
+      "jaccard": 0.008921,
+      "lift": 3.231453,
+      "n_ij": 10
+    },
+    {
+      "source": "cough",
+      "target": "vomiting",
+      "npmi": 0.122907,
+      "jaccard": 0.038079,
+      "lift": 2.067948,
+      "n_ij": 65
+    },
+    {
+      "source": "cough",
+      "target": "loss of appetite",
+      "npmi": 0.108532,
+      "jaccard": 0.011036,
+      "lift": 2.262017,
+      "n_ij": 13
+    },
+    {
+      "source": "cough",
+      "target": "headache",
+      "npmi": 0.101909,
+      "jaccard": 0.036977,
+      "lift": 1.81817,
+      "n_ij": 68
+    },
+    {
+      "source": "depressed mood",
+      "target": "insomnia",
+      "npmi": 0.345925,
+      "jaccard": 0.050607,
+      "lift": 10.755772,
+      "n_ij": 25
+    },
+    {
+      "source": "depressed mood",
+      "target": "memory loss",
+      "npmi": 0.233891,
+      "jaccard": 0.019956,
+      "lift": 6.328558,
+      "n_ij": 9
+    },
+    {
+      "source": "depressed mood",
+      "target": "fatigue",
+      "npmi": 0.16593,
+      "jaccard": 0.030208,
+      "lift": 3.048967,
+      "n_ij": 29
+    },
+    {
+      "source": "depressed mood",
+      "target": "palpitations",
+      "npmi": 0.132464,
+      "jaccard": 0.015929,
+      "lift": 2.843265,
+      "n_ij": 9
+    },
+    {
+      "source": "diarrhea",
+      "target": "vomiting",
+      "npmi": 0.258392,
+      "jaccard": 0.052783,
+      "lift": 4.809689,
+      "n_ij": 55
+    },
+    {
+      "source": "diarrhea",
+      "target": "nausea",
+      "npmi": 0.203759,
+      "jaccard": 0.036385,
+      "lift": 3.878191,
+      "n_ij": 31
+    },
+    {
+      "source": "diarrhea",
+      "target": "fever",
+      "npmi": 0.166112,
+      "jaccard": 0.034261,
+      "lift": 2.807579,
+      "n_ij": 48
+    },
+    {
+      "source": "diarrhea",
+      "target": "fatigue",
+      "npmi": 0.13989,
+      "jaccard": 0.026477,
+      "lift": 2.599004,
+      "n_ij": 26
+    },
+    {
+      "source": "dizziness",
+      "target": "fainting",
+      "npmi": 0.366063,
+      "jaccard": 0.053676,
+      "lift": 9.880079,
+      "n_ij": 46
+    },
+    {
+      "source": "dizziness",
+      "target": "nausea",
+      "npmi": 0.35061,
+      "jaccard": 0.091543,
+      "lift": 6.715791,
+      "n_ij": 105
+    },
+    {
+      "source": "dizziness",
+      "target": "tinnitus",
+      "npmi": 0.33607,
+      "jaccard": 0.016774,
+      "lift": 12.522577,
+      "n_ij": 13
+    },
+    {
+      "source": "dizziness",
+      "target": "headache",
+      "npmi": 0.315325,
+      "jaccard": 0.092833,
+      "lift": 5.11014,
+      "n_ij": 136
+    },
+    {
+      "source": "dizziness",
+      "target": "palpitations",
+      "npmi": 0.298449,
+      "jaccard": 0.04679,
+      "lift": 6.603321,
+      "n_ij": 43
+    },
+    {
+      "source": "dizziness",
+      "target": "fatigue",
+      "npmi": 0.280694,
+      "jaccard": 0.07243,
+      "lift": 4.75288,
+      "n_ij": 93
+    },
+    {
+      "source": "dizziness",
+      "target": "weakness",
+      "npmi": 0.262465,
+      "jaccard": 0.046371,
+      "lift": 5.166967,
+      "n_ij": 46
+    },
+    {
+      "source": "dizziness",
+      "target": "migraine",
+      "npmi": 0.236825,
+      "jaccard": 0.020359,
+      "lift": 5.571107,
+      "n_ij": 17
+    },
+    {
+      "source": "dizziness",
+      "target": "shortness of breath",
+      "npmi": 0.228662,
+      "jaccard": 0.055469,
+      "lift": 3.786835,
+      "n_ij": 71
+    },
+    {
+      "source": "dizziness",
+      "target": "tremor",
+      "npmi": 0.200044,
+      "jaccard": 0.012315,
+      "lift": 4.744489,
+      "n_ij": 10
+    },
+    {
+      "source": "dizziness",
+      "target": "loss of appetite",
+      "npmi": 0.176152,
+      "jaccard": 0.017241,
+      "lift": 3.667855,
+      "n_ij": 15
+    },
+    {
+      "source": "dizziness",
+      "target": "numbness",
+      "npmi": 0.161943,
+      "jaccard": 0.041334,
+      "lift": 2.660676,
+      "n_ij": 57
+    },
+    {
+      "source": "dizziness",
+      "target": "neck pain",
+      "npmi": 0.145392,
+      "jaccard": 0.01919,
+      "lift": 2.846694,
+      "n_ij": 18
+    },
+    {
+      "source": "dizziness",
+      "target": "vomiting",
+      "npmi": 0.126613,
+      "jaccard": 0.03458,
+      "lift": 2.19074,
+      "n_ij": 49
+    },
+    {
+      "source": "dizziness",
+      "target": "memory loss",
+      "npmi": 0.125642,
+      "jaccard": 0.009524,
+      "lift": 2.734458,
+      "n_ij": 8
+    },
+    {
+      "source": "dizziness",
+      "target": "weight loss",
+      "npmi": 0.108042,
+      "jaccard": 0.010369,
+      "lift": 2.345022,
+      "n_ij": 9
+    },
+    {
+      "source": "ear pain",
+      "target": "sore throat",
+      "npmi": 0.385895,
+      "jaccard": 0.043321,
+      "lift": 18.786693,
+      "n_ij": 12
+    },
+    {
+      "source": "ear pain",
+      "target": "headache",
+      "npmi": 0.233102,
+      "jaccard": 0.015521,
+      "lift": 5.673759,
+      "n_ij": 14
+    },
+    {
+      "source": "ear pain",
+      "target": "fever",
+      "npmi": 0.150458,
+      "jaccard": 0.008905,
+      "lift": 3.225373,
+      "n_ij": 10
+    },
+    {
+      "source": "eye pain",
+      "target": "headache",
+      "npmi": 0.288656,
+      "jaccard": 0.011547,
+      "lift": 9.456265,
+      "n_ij": 10
+    },
+    {
+      "source": "fainting",
+      "target": "seizure",
+      "npmi": 0.264601,
+      "jaccard": 0.028125,
+      "lift": 8.063312,
+      "n_ij": 9
+    },
+    {
+      "source": "fainting",
+      "target": "nausea",
+      "npmi": 0.166222,
+      "jaccard": 0.01735,
+      "lift": 3.589102,
+      "n_ij": 11
+    },
+    {
+      "source": "fainting",
+      "target": "fatigue",
+      "npmi": 0.150056,
+      "jaccard": 0.015831,
+      "lift": 3.12853,
+      "n_ij": 12
+    },
+    {
+      "source": "fainting",
+      "target": "vomiting",
+      "npmi": 0.119645,
+      "jaccard": 0.012972,
+      "lift": 2.508838,
+      "n_ij": 11
+    },
+    {
+      "source": "fainting",
+      "target": "shortness of breath",
+      "npmi": 0.113529,
+      "jaccard": 0.012245,
+      "lift": 2.448757,
+      "n_ij": 9
+    },
+    {
+      "source": "fainting",
+      "target": "numbness",
+      "npmi": 0.111473,
+      "jaccard": 0.01221,
+      "lift": 2.381236,
+      "n_ij": 10
+    },
+    {
+      "source": "fatigue",
+      "target": "joint pain",
+      "npmi": 0.29609,
+      "jaccard": 0.031117,
+      "lift": 7.933407,
+      "n_ij": 22
+    },
+    {
+      "source": "fatigue",
+      "target": "headache",
+      "npmi": 0.290609,
+      "jaccard": 0.077827,
+      "lift": 4.834553,
+      "n_ij": 106
+    },
+    {
+      "source": "fatigue",
+      "target": "weakness",
+      "npmi": 0.288906,
+      "jaccard": 0.052326,
+      "lift": 6.135457,
+      "n_ij": 45
+    },
+    {
+      "source": "fatigue",
+      "target": "loss of appetite",
+      "npmi": 0.268254,
+      "jaccard": 0.030137,
+      "lift": 6.529805,
+      "n_ij": 22
+    },
+    {
+      "source": "fatigue",
+      "target": "migraine",
+      "npmi": 0.253069,
+      "jaccard": 0.02276,
+      "lift": 6.364571,
+      "n_ij": 16
+    },
+    {
+      "source": "fatigue",
+      "target": "nausea",
+      "npmi": 0.246134,
+      "jaccard": 0.053672,
+      "lift": 4.425265,
+      "n_ij": 57
+    },
+    {
+      "source": "fatigue",
+      "target": "insomnia",
+      "npmi": 0.211156,
+      "jaccard": 0.02381,
+      "lift": 4.569301,
+      "n_ij": 18
+    },
+    {
+      "source": "fatigue",
+      "target": "muscle pain",
+      "npmi": 0.198984,
+      "jaccard": 0.014409,
+      "lift": 4.705513,
+      "n_ij": 10
+    },
+    {
+      "source": "fatigue",
+      "target": "shortness of breath",
+      "npmi": 0.197874,
+      "jaccard": 0.044597,
+      "lift": 3.366495,
+      "n_ij": 52
+    },
+    {
+      "source": "fatigue",
+      "target": "sore throat",
+      "npmi": 0.177647,
+      "jaccard": 0.024361,
+      "lift": 3.523763,
+      "n_ij": 20
+    },
+    {
+      "source": "fatigue",
+      "target": "palpitations",
+      "npmi": 0.168235,
+      "jaccard": 0.022195,
+      "lift": 3.355236,
+      "n_ij": 18
+    },
+    {
+      "source": "fatigue",
+      "target": "neck pain",
+      "npmi": 0.163083,
+      "jaccard": 0.021092,
+      "lift": 3.263426,
+      "n_ij": 17
+    },
+    {
+      "source": "fatigue",
+      "target": "hair loss",
+      "npmi": 0.156431,
+      "jaccard": 0.015979,
+      "lift": 3.283848,
+      "n_ij": 12
+    },
+    {
+      "source": "fatigue",
+      "target": "memory loss",
+      "npmi": 0.149845,
+      "jaccard": 0.011315,
+      "lift": 3.319158,
+      "n_ij": 8
+    },
+    {
+      "source": "fatigue",
+      "target": "weight loss",
+      "npmi": 0.147938,
+      "jaccard": 0.013624,
+      "lift": 3.162722,
+      "n_ij": 10
+    },
+    {
+      "source": "fatigue",
+      "target": "fever",
+      "npmi": 0.145211,
+      "jaccard": 0.040123,
+      "lift": 2.359397,
+      "n_ij": 65
+    },
+    {
+      "source": "fatigue",
+      "target": "numbness",
+      "npmi": 0.114322,
+      "jaccard": 0.029226,
+      "lift": 2.096406,
+      "n_ij": 37
+    },
+    {
+      "source": "fever",
+      "target": "runny nose",
+      "npmi": 0.288106,
+      "jaccard": 0.034305,
+      "lift": 6.315416,
+      "n_ij": 40
+    },
+    {
+      "source": "fever",
+      "target": "sore throat",
+      "npmi": 0.277684,
+      "jaccard": 0.043124,
+      "lift": 5.463988,
+      "n_ij": 53
+    },
+    {
+      "source": "fever",
+      "target": "vomiting",
+      "npmi": 0.240482,
+      "jaccard": 0.068675,
+      "lift": 3.620039,
+      "n_ij": 114
+    },
+    {
+      "source": "fever",
+      "target": "headache",
+      "npmi": 0.22915,
+      "jaccard": 0.070067,
+      "lift": 3.335935,
+      "n_ij": 125
+    },
+    {
+      "source": "fever",
+      "target": "loss of appetite",
+      "npmi": 0.22758,
+      "jaccard": 0.023156,
+      "lift": 4.689196,
+      "n_ij": 27
+    },
+    {
+      "source": "fever",
+      "target": "night sweats",
+      "npmi": 0.213066,
+      "jaccard": 0.009124,
+      "lift": 5.250607,
+      "n_ij": 10
+    },
+    {
+      "source": "fever",
+      "target": "swollen lymph nodes",
+      "npmi": 0.172837,
+      "jaccard": 0.011504,
+      "lift": 3.668862,
+      "n_ij": 13
+    },
+    {
+      "source": "fever",
+      "target": "weakness",
+      "npmi": 0.152127,
+      "jaccard": 0.025915,
+      "lift": 2.712504,
+      "n_ij": 34
+    },
+    {
+      "source": "fever",
+      "target": "joint pain",
+      "npmi": 0.145458,
+      "jaccard": 0.012111,
+      "lift": 2.95408,
+      "n_ij": 14
+    },
+    {
+      "source": "fever",
+      "target": "nasal congestion",
+      "npmi": 0.127766,
+      "jaccard": 0.009607,
+      "lift": 2.67047,
+      "n_ij": 11
+    },
+    {
+      "source": "fever",
+      "target": "rash",
+      "npmi": 0.115066,
+      "jaccard": 0.033846,
+      "lift": 2.012591,
+      "n_ij": 55
+    },
+    {
+      "source": "fever",
+      "target": "nausea",
+      "npmi": 0.113874,
+      "jaccard": 0.029703,
+      "lift": 2.04425,
+      "n_ij": 45
+    },
+    {
+      "source": "hair loss",
+      "target": "itching",
+      "npmi": 0.118794,
+      "jaccard": 0.012539,
+      "lift": 2.466852,
+      "n_ij": 12
+    },
+    {
+      "source": "hand pain",
+      "target": "numbness",
+      "npmi": 0.177631,
+      "jaccard": 0.010796,
+      "lift": 4.146152,
+      "n_ij": 8
+    },
+    {
+      "source": "headache",
+      "target": "migraine",
+      "npmi": 0.379017,
+      "jaccard": 0.043142,
+      "lift": 11.40601,
+      "n_ij": 39
+    },
+    {
+      "source": "headache",
+      "target": "neck pain",
+      "npmi": 0.316501,
+      "jaccard": 0.05015,
+      "lift": 7.056914,
+      "n_ij": 50
+    },
+    {
+      "source": "headache",
+      "target": "nausea",
+      "npmi": 0.303111,
+      "jaccard": 0.07526,
+      "lift": 5.365526,
+      "n_ij": 94
+    },
+    {
+      "source": "headache",
+      "target": "tinnitus",
+      "npmi": 0.276411,
+      "jaccard": 0.011507,
+      "lift": 8.596604,
+      "n_ij": 10
+    },
+    {
+      "source": "headache",
+      "target": "sore throat",
+      "npmi": 0.231464,
+      "jaccard": 0.033981,
+      "lift": 4.533826,
+      "n_ij": 35
+    },
+    {
+      "source": "headache",
+      "target": "weakness",
+      "npmi": 0.197371,
+      "jaccard": 0.032937,
+      "lift": 3.608751,
+      "n_ij": 36
+    },
+    {
+      "source": "headache",
+      "target": "muscle pain",
+      "npmi": 0.17384,
+      "jaccard": 0.011996,
+      "lift": 3.80557,
+      "n_ij": 11
+    },
+    {
+      "source": "headache",
+      "target": "loss of appetite",
+      "npmi": 0.160727,
+      "jaccard": 0.015609,
+      "lift": 3.273322,
+      "n_ij": 15
+    },
+    {
+      "source": "headache",
+      "target": "nasal congestion",
+      "npmi": 0.157466,
+      "jaccard": 0.011853,
+      "lift": 3.355449,
+      "n_ij": 11
+    },
+    {
+      "source": "headache",
+      "target": "joint pain",
+      "npmi": 0.152267,
+      "jaccard": 0.012752,
+      "lift": 3.181547,
+      "n_ij": 12
+    },
+    {
+      "source": "headache",
+      "target": "seizure",
+      "npmi": 0.144142,
+      "jaccard": 0.017839,
+      "lift": 2.821206,
+      "n_ij": 18
+    },
+    {
+      "source": "headache",
+      "target": "palpitations",
+      "npmi": 0.142213,
+      "jaccard": 0.019361,
+      "lift": 2.740946,
+      "n_ij": 20
+    },
+    {
+      "source": "headache",
+      "target": "runny nose",
+      "npmi": 0.137174,
+      "jaccard": 0.014359,
+      "lift": 2.777364,
+      "n_ij": 14
+    },
+    {
+      "source": "headache",
+      "target": "vomiting",
+      "npmi": 0.129301,
+      "jaccard": 0.036618,
+      "lift": 2.194492,
+      "n_ij": 55
+    },
+    {
+      "source": "headache",
+      "target": "numbness",
+      "npmi": 0.126003,
+      "jaccard": 0.035254,
+      "lift": 2.166193,
+      "n_ij": 52
+    },
+    {
+      "source": "headache",
+      "target": "sneezing",
+      "npmi": 0.106273,
+      "jaccard": 0.013834,
+      "lift": 2.206462,
+      "n_ij": 14
+    },
+    {
+      "source": "headache",
+      "target": "insomnia",
+      "npmi": 0.106082,
+      "jaccard": 0.01217,
+      "lift": 2.239642,
+      "n_ij": 12
+    },
+    {
+      "source": "heartburn",
+      "target": "nausea",
+      "npmi": 0.185477,
+      "jaccard": 0.016639,
+      "lift": 4.235942,
+      "n_ij": 10
+    },
+    {
+      "source": "heartburn",
+      "target": "numbness",
+      "npmi": 0.113096,
+      "jaccard": 0.010165,
+      "lift": 2.473143,
+      "n_ij": 8
+    },
+    {
+      "source": "insomnia",
+      "target": "weakness",
+      "npmi": 0.186842,
+      "jaccard": 0.018735,
+      "lift": 4.463455,
+      "n_ij": 8
+    },
+    {
+      "source": "itching",
+      "target": "rash",
+      "npmi": 0.487504,
+      "jaccard": 0.17289,
+      "lift": 10.006342,
+      "n_ij": 213
+    },
+    {
+      "source": "itching",
+      "target": "sneezing",
+      "npmi": 0.164959,
+      "jaccard": 0.020243,
+      "lift": 3.220612,
+      "n_ij": 20
+    },
+    {
+      "source": "joint pain",
+      "target": "numbness",
+      "npmi": 0.15315,
+      "jaccard": 0.012853,
+      "lift": 3.293672,
+      "n_ij": 10
+    },
+    {
+      "source": "knee pain",
+      "target": "unspecified pain",
+      "npmi": 0.206161,
+      "jaccard": 0.021008,
+      "lift": 4.975846,
+      "n_ij": 10
+    },
+    {
+      "source": "leg pain",
+      "target": "numbness",
+      "npmi": 0.176262,
+      "jaccard": 0.023175,
+      "lift": 3.489336,
+      "n_ij": 20
+    },
+    {
+      "source": "leg pain",
+      "target": "weakness",
+      "npmi": 0.151322,
+      "jaccard": 0.016771,
+      "lift": 3.35864,
+      "n_ij": 8
+    },
+    {
+      "source": "leg pain",
+      "target": "unspecified pain",
+      "npmi": 0.125857,
+      "jaccard": 0.014787,
+      "lift": 2.739179,
+      "n_ij": 8
+    },
+    {
+      "source": "loss of appetite",
+      "target": "nausea",
+      "npmi": 0.264064,
+      "jaccard": 0.029557,
+      "lift": 6.686271,
+      "n_ij": 18
+    },
+    {
+      "source": "loss of appetite",
+      "target": "weakness",
+      "npmi": 0.206369,
+      "jaccard": 0.019753,
+      "lift": 5.218809,
+      "n_ij": 8
+    },
+    {
+      "source": "loss of appetite",
+      "target": "vomiting",
+      "npmi": 0.161757,
+      "jaccard": 0.0157,
+      "lift": 3.375527,
+      "n_ij": 13
+    },
+    {
+      "source": "migraine",
+      "target": "nausea",
+      "npmi": 0.235158,
+      "jaccard": 0.020619,
+      "lift": 5.973988,
+      "n_ij": 12
+    },
+    {
+      "source": "migraine",
+      "target": "numbness",
+      "npmi": 0.133266,
+      "jaccard": 0.01039,
+      "lift": 2.906581,
+      "n_ij": 8
+    },
+    {
+      "source": "nasal congestion",
+      "target": "runny nose",
+      "npmi": 0.388696,
+      "jaccard": 0.048889,
+      "lift": 19.851117,
+      "n_ij": 11
+    },
+    {
+      "source": "nasal congestion",
+      "target": "sneezing",
+      "npmi": 0.358764,
+      "jaccard": 0.041985,
+      "lift": 15.770609,
+      "n_ij": 11
+    },
+    {
+      "source": "nasal congestion",
+      "target": "sore throat",
+      "npmi": 0.333255,
+      "jaccard": 0.036545,
+      "lift": 12.962145,
+      "n_ij": 11
+    },
+    {
+      "source": "nasal congestion",
+      "target": "shortness of breath",
+      "npmi": 0.188297,
+      "jaccard": 0.014728,
+      "lift": 4.329942,
+      "n_ij": 10
+    },
+    {
+      "source": "nausea",
+      "target": "vomiting",
+      "npmi": 0.331906,
+      "jaccard": 0.083408,
+      "lift": 6.316379,
+      "n_ij": 93
+    },
+    {
+      "source": "nausea",
+      "target": "weakness",
+      "npmi": 0.238009,
+      "jaccard": 0.038615,
+      "lift": 4.948418,
+      "n_ij": 29
+    },
+    {
+      "source": "nausea",
+      "target": "weight loss",
+      "npmi": 0.217814,
+      "jaccard": 0.021452,
+      "lift": 5.145628,
+      "n_ij": 13
+    },
+    {
+      "source": "nausea",
+      "target": "neck pain",
+      "npmi": 0.173761,
+      "jaccard": 0.021962,
+      "lift": 3.603712,
+      "n_ij": 15
+    },
+    {
+      "source": "nausea",
+      "target": "shortness of breath",
+      "npmi": 0.132869,
+      "jaccard": 0.028222,
+      "lift": 2.430692,
+      "n_ij": 30
+    },
+    {
+      "source": "nausea",
+      "target": "palpitations",
+      "npmi": 0.108835,
+      "jaccard": 0.014409,
+      "lift": 2.332838,
+      "n_ij": 10
+    },
+    {
+      "source": "neck pain",
+      "target": "shoulder pain",
+      "npmi": 0.299848,
+      "jaccard": 0.034268,
+      "lift": 10.026205,
+      "n_ij": 11
+    },
+    {
+      "source": "neck pain",
+      "target": "numbness",
+      "npmi": 0.185117,
+      "jaccard": 0.02439,
+      "lift": 3.68203,
+      "n_ij": 21
+    },
+    {
+      "source": "numbness",
+      "target": "weakness",
+      "npmi": 0.184939,
+      "jaccard": 0.029915,
+      "lift": 3.48687,
+      "n_ij": 28
+    },
+    {
+      "source": "numbness",
+      "target": "shoulder pain",
+      "npmi": 0.178079,
+      "jaccard": 0.017544,
+      "lift": 3.766352,
+      "n_ij": 14
+    },
+    {
+      "source": "numbness",
+      "target": "palpitations",
+      "npmi": 0.137028,
+      "jaccard": 0.018349,
+      "lift": 2.724042,
+      "n_ij": 16
+    },
+    {
+      "source": "palpitations",
+      "target": "shortness of breath",
+      "npmi": 0.270127,
+      "jaccard": 0.040155,
+      "lift": 6.030542,
+      "n_ij": 31
+    },
+    {
+      "source": "palpitations",
+      "target": "weakness",
+      "npmi": 0.165412,
+      "jaccard": 0.018711,
+      "lift": 3.687202,
+      "n_ij": 9
+    },
+    {
+      "source": "runny nose",
+      "target": "sneezing",
+      "npmi": 0.458557,
+      "jaccard": 0.083893,
+      "lift": 23.310023,
+      "n_ij": 25
+    },
+    {
+      "source": "runny nose",
+      "target": "sore throat",
+      "npmi": 0.318656,
+      "jaccard": 0.04023,
+      "lift": 10.728997,
+      "n_ij": 14
+    },
+    {
+      "source": "shortness of breath",
+      "target": "wheezing",
+      "npmi": 0.268016,
+      "jaccard": 0.025111,
+      "lift": 6.985344,
+      "n_ij": 17
+    },
+    {
+      "source": "shortness of breath",
+      "target": "sneezing",
+      "npmi": 0.117133,
+      "jaccard": 0.014379,
+      "lift": 2.46085,
+      "n_ij": 11
+    },
+    {
+      "source": "shortness of breath",
+      "target": "weakness",
+      "npmi": 0.112496,
+      "jaccard": 0.01854,
+      "lift": 2.276662,
+      "n_ij": 16
+    },
+    {
+      "source": "sneezing",
+      "target": "sore throat",
+      "npmi": 0.197745,
+      "jaccard": 0.02046,
+      "lift": 4.870624,
+      "n_ij": 8
+    },
+    {
+      "source": "sore throat",
+      "target": "vomiting",
+      "npmi": 0.103283,
+      "jaccard": 0.015284,
+      "lift": 2.157871,
+      "n_ij": 14
+    }
+  ]
+}

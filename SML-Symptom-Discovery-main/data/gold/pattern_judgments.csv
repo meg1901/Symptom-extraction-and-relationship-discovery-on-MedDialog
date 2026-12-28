@@ -1,0 +1,36 @@
+phrase,correct,note
+pain,1,generic symptom word
+lump,1,patient complaint
+multiple small cysts,1,complaint or finding patients report
+high blood pressure,0,a sign or diagnosis rather than a symptom
+irregular periods,1,symptom phrase missing from the lexicon
+small lump,1,lump variant
+bump,1,complaint
+large lump,1,lump variant
+lower abdominal pain,1,abdominal-pain variant
+sharp pains,1,pain variant
+low back pain,1,back-pain variant
+burning sensation,1,symptom phrase
+of pain,0,fragment
+lump under,0,fragment
+cyst,1,complaint patients report
+small bump,1,lump variant
+constant pain,1,pain variant
+burning,1,symptom word
+swelling,1,symptom word
+regular periods,0,a normal finding rather than a symptom
+sharp pain,1,pain variant
+dull ache,1,pain variant
+period,0,ambiguous by itself
+burning pain,1,pain variant
+chronic back pain,1,back-pain variant
+chest pains,1,plural the lexicon missed
+viral fever,1,fever variant
+blood test,0,a procedure
+noticed a lump,1,lump complaint
+red rash,1,rash variant
+missed my periods,1,menstrual symptom phrase
+serious back pain,1,back-pain variant
+dull pain,1,pain variant
+slight pain,1,pain variant
+ache,1,symptom word

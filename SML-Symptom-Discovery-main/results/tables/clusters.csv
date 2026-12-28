@@ -1,0 +1,8 @@
+cluster,size,modularity,symptoms
+0,16,0.3973361455700472,body aches | chest congestion | chills | cough | ear pain | fever | loss of appetite | nasal congestion | night sweats | rib pain | runny nose | sneezing | sore throat | swollen lymph nodes | weakness | wheezing
+1,14,0.3973361455700472,blurred vision | confusion | dizziness | eye pain | fainting | fatigue | hair loss | headache | joint pain | memory loss | migraine | muscle pain | seizure | tinnitus
+2,11,0.3973361455700472,abdominal pain | bloating | blood in stool | constipation | diarrhea | knee pain | nausea | testicular pain | unspecified pain | vomiting | weight loss
+3,11,0.3973361455700472,arm pain | back pain | hand pain | hematuria | hip pain | leg pain | neck pain | numbness | pelvic pain | shoulder pain | urinary frequency
+4,8,0.3973361455700472,anxiety | chest pain | depressed mood | heartburn | insomnia | palpitations | shortness of breath | tremor
+5,3,0.3973361455700472,acne | itching | rash
+6,2,0.3973361455700472,bruising | lump

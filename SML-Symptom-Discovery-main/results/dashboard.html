@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Symptom graph project</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Iowan Old Style", serif; color: #1c2833; background: #f7f4ef; }
+  header, main { max-width: 980px; margin: 0 auto; padding: 28px 22px; }
+  header { background: #1b4f72; color: white; max-width: none; }
+  header div { max-width: 980px; margin: 0 auto; }
+  h1 { font-weight: 500; margin-bottom: 8px; }
+  h2 { font-weight: 500; margin-top: 0; }
+  section { background: white; border: 1px solid #e5e0d8; padding: 18px 20px; margin: 16px 0; }
+  img { max-width: 100%; height: auto; }
+  table { border-collapse: collapse; width: 100%; font-family: "Source Sans 3", sans-serif; font-size: 14px; }
+  th, td { border-bottom: 1px solid #e5e0d8; text-align: left; padding: 6px 8px; vertical-align: top; }
+  .note { color: #5d6d7e; font-size: 15px; }
+  a { color: #1b4f72; }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Symptom graph project</h1>
+  <p>Machine learning symptom extraction and relationship discovery on MedDialog.
+  This is a course project, not a diagnostic tool.</p>
+  <p><a style="color:#f7f4ef" href="/">Try the live extractor</a></p>
+</div></header>
+<main>
+<section><h2>Data</h2><p class='note'>OpenMed/MedDialog patient messages. 24000 seeded dialogues. 51.4% contain at least one affirmed symptom.</p><img src='figures/length_hist.png' alt='Message lengths'/><img src='figures/symptom_frequency.png' alt='Symptom frequency'/><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>symptom</th>
+      <th>dialogues</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>abdominal pain</td>
+      <td>1225</td>
+    </tr>
+    <tr>
+      <td>back pain</td>
+      <td>1158</td>
+    </tr>
+    <tr>
+      <td>fever</td>
+      <td>1063</td>
+    </tr>
+    <tr>
+      <td>cough</td>
+      <td>1061</td>
+    </tr>
+    <tr>
+      <td>headache</td>
+      <td>846</td>
+    </tr>
+    <tr>
+      <td>itching</td>
+      <td>828</td>
+    </tr>
+    <tr>
+      <td>dizziness</td>
+      <td>755</td>
+    </tr>
+    <tr>
+      <td>vomiting</td>
+      <td>711</td>
+    </tr>
+    <tr>
+      <td>lump</td>
+      <td>689</td>
+    </tr>
+    <tr>
+      <td>numbness</td>
+      <td>681</td>
+    </tr>
+    <tr>
+      <td>chest pain</td>
+      <td>657</td>
+    </tr>
+    <tr>
+      <td>fatigue</td>
+      <td>622</td>
+    </tr>
+    <tr>
+      <td>rash</td>
+      <td>617</td>
+    </tr>
+    <tr>
+      <td>anxiety</td>
+      <td>607</td>
+    </tr>
+    <tr>
+      <td>shortness of breath</td>
+      <td>596</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>Assertion</h2><img src='figures/assertion_mix.png' alt='Assertion statuses'/></section><section><h2>Extraction</h2><img src='figures/extraction_f1.png' alt='Extraction scores'/><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>precision</th>
+      <th>recall</th>
+      <th>f1</th>
+      <th>exact_match</th>
+      <th>tp</th>
+      <th>fp</th>
+      <th>fn</th>
+      <th>n</th>
+      <th>model</th>
+      <th>macro_f1</th>
+      <th>f1_ci_low</th>
+      <th>f1_ci_high</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0.893</td>
+      <td>0.694</td>
+      <td>0.781</td>
+      <td>0.570</td>
+      <td>109</td>
+      <td>13</td>
+      <td>48</td>
+      <td>100</td>
+      <td>lexicon</td>
+      <td>0.616</td>
+      <td>0.723</td>
+      <td>0.833</td>
+    </tr>
+    <tr>
+      <td>0.954</td>
+      <td>0.662</td>
+      <td>0.782</td>
+      <td>0.570</td>
+      <td>104</td>
+      <td>5</td>
+      <td>53</td>
+      <td>100</td>
+      <td>context</td>
+      <td>0.596</td>
+      <td>0.725</td>
+      <td>0.830</td>
+    </tr>
+    <tr>
+      <td>0.971</td>
+      <td>0.217</td>
+      <td>0.354</td>
+      <td>0.310</td>
+      <td>34</td>
+      <td>1</td>
+      <td>123</td>
+      <td>100</td>
+      <td>triggered</td>
+      <td>0.206</td>
+      <td>0.257</td>
+      <td>0.448</td>
+    </tr>
+    <tr>
+      <td>0.902</td>
+      <td>0.643</td>
+      <td>0.751</td>
+      <td>0.550</td>
+      <td>101</td>
+      <td>11</td>
+      <td>56</td>
+      <td>100</td>
+      <td>logreg</td>
+      <td>0.535</td>
+      <td>0.687</td>
+      <td>0.807</td>
+    </tr>
+    <tr>
+      <td>0.912</td>
+      <td>0.662</td>
+      <td>0.768</td>
+      <td>0.560</td>
+      <td>104</td>
+      <td>10</td>
+      <td>53</td>
+      <td>100</td>
+      <td>svm</td>
+      <td>0.564</td>
+      <td>0.706</td>
+      <td>0.819</td>
+    </tr>
+    <tr>
+      <td>0.906</td>
+      <td>0.675</td>
+      <td>0.774</td>
+      <td>0.570</td>
+      <td>106</td>
+      <td>11</td>
+      <td>51</td>
+      <td>100</td>
+      <td>hybrid_svm</td>
+      <td>0.589</td>
+      <td>0.713</td>
+      <td>0.826</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>Relationships</h2><img src='figures/npmi_heatmap.png' alt='NPMI heatmap'/><img src='figures/symptom_graph.png' alt='Symptom graph'/><img src='figures/cluster_sizes.png' alt='Cluster sizes'/><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>size</th>
+      <th>modularity</th>
+      <th>symptoms</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>16</td>
+      <td>0.397</td>
+      <td>body aches | chest congestion | chills | cough | ear pain | fever | loss of appetite | nasal congestion | night sweats | rib pain | runny nose | sneezing | sore throat | swollen lymph nodes | weakness | wheezing</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>14</td>
+      <td>0.397</td>
+      <td>blurred vision | confusion | dizziness | eye pain | fainting | fatigue | hair loss | headache | joint pain | memory loss | migraine | muscle pain | seizure | tinnitus</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>11</td>
+      <td>0.397</td>
+      <td>abdominal pain | bloating | blood in stool | constipation | diarrhea | knee pain | nausea | testicular pain | unspecified pain | vomiting | weight loss</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>11</td>
+      <td>0.397</td>
+      <td>arm pain | back pain | hand pain | hematuria | hip pain | leg pain | neck pain | numbness | pelvic pain | shoulder pain | urinary frequency</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>8</td>
+      <td>0.397</td>
+      <td>anxiety | chest pain | depressed mood | heartburn | insomnia | palpitations | shortness of breath | tremor</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>3</td>
+      <td>0.397</td>
+      <td>acne | itching | rash</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>2</td>
+      <td>0.397</td>
+      <td>bruising | lump</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>Symptom expansion</h2><p class='note'>Leave-one-out retrieval of a held-out symptom from the other symptoms in the same body system.</p><img src='figures/expansion_recall.png' alt='Expansion recall'/><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>trials</th>
+      <th>mrr</th>
+      <th>recall@5</th>
+      <th>recall@10</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>npmi</td>
+      <td>71</td>
+      <td>0.405</td>
+      <td>0.521</td>
+      <td>0.606</td>
+    </tr>
+    <tr>
+      <td>jaccard</td>
+      <td>71</td>
+      <td>0.326</td>
+      <td>0.408</td>
+      <td>0.507</td>
+    </tr>
+    <tr>
+      <td>lift</td>
+      <td>71</td>
+      <td>0.442</td>
+      <td>0.549</td>
+      <td>0.620</td>
+    </tr>
+    <tr>
+      <td>chi2</td>
+      <td>71</td>
+      <td>0.364</td>
+      <td>0.507</td>
+      <td>0.563</td>
+    </tr>
+    <tr>
+      <td>ppr</td>
+      <td>71</td>
+      <td>0.248</td>
+      <td>0.380</td>
+      <td>0.479</td>
+    </tr>
+  </tbody>
+</table></section><section><h2>Phrases induced from triggers</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>phrase</th>
+      <th>count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>pain</td>
+      <td>131</td>
+    </tr>
+    <tr>
+      <td>lump</td>
+      <td>76</td>
+    </tr>
+    <tr>
+      <td>multiple small cysts</td>
+      <td>61</td>
+    </tr>
+    <tr>
+      <td>high blood pressure</td>
+      <td>22</td>
+    </tr>
+    <tr>
+      <td>irregular periods</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>small lump</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>bump</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>large lump</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <td>lower abdominal pain</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>sharp pains</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>low back pain</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>burning sensation</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>of pain</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>lump under</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>cyst</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>small bump</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>constant pain</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>burning</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>swelling</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>regular periods</td>
+      <td>7</td>
+    </tr>
+  </tbody>
+</table></section>
+</main>
+</body>
+</html>

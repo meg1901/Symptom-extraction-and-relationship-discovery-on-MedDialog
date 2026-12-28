@@ -1,0 +1,101 @@
+gold_id,doc_id,sent_i,sentence,pre_affirmed,pre_other,n_aff,has_neg_cue
+g000,val-20863,3,the pain has eases but she is now suffering with stomach ache and diarrhea .,abdominal pain|diarrhea,,2,False
+g001,val-22423,4,i feel very light headed when i walk and cough.,cough|dizziness,,2,False
+g002,val-23571,0,suggest treatment for cold cough and fever.,cough|fever,,2,False
+g003,val-21068,3,this morning the er called to check up on her and i told him she woke up with a throat pain and had a smaller fever than she has had and he said the if she complains of throat pain buy end of day to bring her back in what do i do,fever|sore throat,,2,False
+g004,val-22587,22,it feels like severe gas pains but i feel tired and cold and have a headache.,fatigue|headache,,2,False
+g005,val-21442,0,suggest treatment for headache and vomiting with hydrocephalus.,headache|vomiting,,2,False
+g006,val-20912,3,hi i had fever and cough for 4 days and doctor says its viral.,cough|fever,,2,False
+g007,val-22093,7,he on over 12 different meds for back pain diabeties heart problems and depression.,back pain|depressed mood,,2,False
+g008,val-20239,1,hello dr i am 27 year old man that has extreme fatigue weakness some blured vision on and off headaces on and off.,fatigue|weakness,,2,False
+g009,val-20724,0,what causes anxiety and blood in stool?,anxiety|blood in stool,,2,False
+g010,val-21078,0,what causes back pain and headache?,back pain|headache,,2,False
+g011,val-20938,3,5 last night with headaches specifically at the back of my head checked my bp its 117/77 muscle aches lower back pains chills and also my eyes would hurt as well and there are times that my lower right body will hurt but only lasted a few seconds.,body aches|chills|headache,,3,False
+g012,val-20970,0,tingling in arms numbness in face and mouth chills anxiety clenching jaw tight head bad memory.,anxiety|chills|numbness,,3,False
+g013,val-23342,0,what causes high bp depression and anxiety after having mirena?,anxiety|depressed mood,,2,False
+g014,val-20317,3,during which i had a lot of abdominal pain nausea .,abdominal pain|nausea,,2,False
+g015,val-20383,0,neck pain on coughing gurgling sound in vein.,cough|neck pain,,2,False
+g016,val-23088,0,what causes body ache along with headaches after an accident?,body aches|headache,,2,False
+g017,val-20420,4,i have been using powders and they usually work but i suddenly came up with this itchy rash.,itching|rash,,2,False
+g018,val-20118,0,ptsd get hand tremors body jerks walking seizure prescribed clonazepam.,seizure|tremor,,2,False
+g019,val-20481,8,in fact i seem to be getting a rash where i have been itching.,itching|rash,,2,False
+g020,val-20301,0,can appendicitis surgery cause weight loss weakness?,weakness|weight loss,,2,False
+g021,val-20158,2,low fever daily constant fatigue.,fatigue|fever,,2,False
+g022,val-21348,1,i have cold like symptoms stuffy nose pressure in my ears sneezing and coughing.,cough|nasal congestion|sneezing,,3,False
+g023,val-23448,0,what causes rash on the temple and trunk after running a low fever?,fever|rash,,2,False
+g024,val-23797,7,current problems are weight loss severe hair fall less appetite weakness not able to eat or smell non veg items no hunger.,weakness|weight loss,,2,True
+g025,val-22009,0,anxiety arm numnbness low blood pressure nausea fatigue.,anxiety|fatigue|nausea,,3,False
+g026,val-23836,3,difficulty often comes when i lay down for bed and is followed by shortness of breath and cough.,cough|shortness of breath,,2,False
+g027,val-21818,3,i had fever and chill the last 2 nights 2 too.,chills|fever,,2,False
+g028,val-21462,2,it is very painful and causing a headache neck ache.,headache|neck pain,,2,False
+g029,val-23956,0,what is the treatment of persistent cough and nasal congestion in a child?,cough|nasal congestion,,2,False
+g030,val-20485,4,i can t even laugh hard without having a coughing fit.,,cough,0,True
+g031,val-23700,2,time what is going on with mei have been having these really bad chest pains where it gets so unstable it makes it hard to breath it gives me these really bad headaches and back aches it makes my arms hurt and my body just feels so weak and not right .,headache|shortness of breath,,2,True
+g032,val-22087,1,i always have like a flu when iam home running nose and congested what could it be iam 31yrs and the problem is when get into some houses i get like a flu no temperature but sneezing and running nose or even if drink something cold what could it be,runny nose|sneezing,,2,True
+g033,val-22680,5,we have not yet tried it but from yesterday night her cough has come down she is also feeding well.,cough,,1,True
+g034,val-20961,3,my underwear keeps getting wet and i am not sure if it is just sweating from the anxiety or if i am having bladder problems becuase i need to urinate all the time.,anxiety,,1,True
+g035,val-21265,8,the penis skin is good and no bruising showing just the swollen veins.,,bruising,0,True
+g036,val-23697,13,one thing i was doing from last six months is regularly drinking 2 table spoon of fiber just before sleep because i had constipation issue and if i do not take this fiber i start having blood in stood.,constipation,,1,True
+g037,val-20984,7,there was at no time a rash present.,,rash,0,True
+g038,val-21769,0,light headedness blurry vision no concentration out of control actions shortness of breath.,blurred vision,shortness of breath,1,True
+g039,val-21781,1,i recently stopped taking birth control and have itching inside my vagina no discharge or smell.,itching,,1,True
+g040,val-23941,1,bead stuck in 4 yr old ear and just got back from clinic nurses could not take it out tries tweezers alike and vaccum my child has got ear ache now but i ve been given a date on thursday to go see a specialist what should i do?,,ear pain,0,True
+g041,val-21440,4,i finished the antibiotics and i feel it is not completely gone as ow i have intense itching and a rash and i am still tired and a little weak.,itching|rash,,2,True
+g042,val-22936,2,i am a rather nervous person with a history of anxiety but lately it is peen the pain that worries me.,,anxiety,0,True
+g043,val-21052,3,and these days i feel more sleepy lazy and got bad headache that dose not allow me to concentrate even for the simplest things!,headache,,1,True
+g044,val-22163,4,i have periods of a hypomanic switch into periods of depression fast but depression does not go to the point of suicidal thoughts.,depressed mood,suicidal ideation,1,True
+g045,val-21807,8,the neurologist does not want to start meds even though weve had 20 seizures!,seizure,,1,True
+g046,val-21377,3,he drinks approximately six glasses of water daily with no other symptoms of cloudy urine or pain when urinating.,dysuria,,1,True
+g047,val-20692,3,hi my name i lisa and i would like to tell you some of my problems just for an opion if thats ok i get mood swings one minute im fine the next im i hear and see things that no one eles does i lose my temper easy i have really bad nreves i have anxiety im under a lot of stress i cant sleep at night at all i worry a lot.,anxiety,,1,True
+g048,val-21260,2,since then i have had severe neck pain and not able to lay down due to the pain.,neck pain,,1,True
+g049,val-22163,5,insomnia extreme active periods and periods of no motivation to do anything.,insomnia,,1,True
+g050,val-21024,2,i am doing fine someday like a normal person but suddenly starts feeling something is rotating in the head but there is no headache .,,headache,0,True
+g051,val-21691,1,i fell twice iceskating and landed both timed in rear bruising my coccyx this was over 2 weeks ago anc it s not getting better and i have pins and needles in my fingers often?,bruising,numbness,1,True
+g052,val-22577,8,my symptoms are not severe or very discomforting in terms of pain difficulty swallowing etc.,difficulty swallowing,,1,True
+g053,val-20527,1,suffering from high bp 160/120 since 2 months i am taking bp medicines but there is no effect have depression issue plz guide me.,,depressed mood,0,True
+g054,val-21379,4,i thought maybe sinus problems but i am not having a headache or pressure other than in my teeth.,,headache,0,True
+g055,val-21757,0,acne forming blisters bleeding.,acne,,1,False
+g056,val-23138,2,had seatbelt on so there are marks were the impact pulled on my lower stomach and i just noticed last night that i have dark bruising on the top and underneath my scrotum is sensitive and sore at touch.,bruising,,1,False
+g057,val-20324,1,hello three days ago i was feeling back pain no burning or pain when urinating but a fullness in the bladder.,back pain,dysuria,1,True
+g058,val-21820,2,hi doctor i have intermittent shoulder pain mostly in the areas where neck and shoulder meets and in the rotator cuff.,shoulder pain,,1,False
+g059,val-20224,1,i get joint and muscle pain with positive ana test and normal esr and crp.,muscle pain,,1,False
+g060,val-23026,0,what causes dizziness and inability of eyes to focus?,dizziness,,1,False
+g061,val-22335,1,hi doctor i have slight stomach pain and found blood stain in motion please help.,abdominal pain,,1,False
+g062,val-21895,3,after the second day in the morning i fainted and heartbeat were excessively fast along with muscle of all over body feeling warm.,fainting,,1,False
+g063,val-20891,5,the pain is very severe and seems rather unpredictable but it does seem to be triggered by either over eating or anxiety.,anxiety,,1,False
+g064,val-21655,6,but she is not getting cured the vomiting problem when ever she take even a small piece of fruit is getting vomited.,vomiting,vomiting,1,True
+g065,val-22344,0,suggest treatment for severe shoulder pain.,shoulder pain,,1,False
+g066,val-23106,1,the right side of jaw pain.,jaw pain,,1,False
+g067,val-20757,8,i do have diarrhea often.,diarrhea,,1,False
+g068,val-23854,9,sometimes i feel it is not just depression but there might be some other problem with his personality.,depressed mood,,1,True
+g069,val-21222,9,i m confused as to which age i should be using.,confusion,,1,False
+g070,val-22168,3,now i am having a issue with my tongue irritating and my upper lips is very chapped it looks like a rash but not signs of sores.,rash,,1,True
+g071,val-21656,15,most of the time when i take an attack it feels like i have a golf ball on fire in my throat and i get severe chest pain upper abdomen and upper back.,chest pain,,1,False
+g072,val-20715,15,putting me in harsher pain i wish he gave me anxiety pills or something anyway hit me up if u wanna know how i went,anxiety,,1,False
+g073,val-22943,1,i have had severe lower chest pain that radiates to my ribs and back.,chest pain,,1,False
+g074,val-21658,5,i am having very mild but sharp pin pinch type of chest chest pain.,chest pain,,1,False
+g075,val-21758,4,i completely blacked out for about 3 minutes.,fainting,,1,False
+g076,val-22121,2,i have been having sever chest pain and under left ribs.,chest pain,,1,False
+g077,val-23247,3,although swelling has gone down there is still a lump on the eyebrow bone which feels like solid bone.,lump,,1,False
+g078,val-21406,4,i am considering using taheebo tea for the lump.,lump,,1,False
+g079,val-23374,5,my job is standing all day and lifting i have started having extreme abdominal pain area started from the right side and is burning also.,abdominal pain,,1,False
+g080,val-23324,3,he didnt went to the school nurse.,,,0,False
+g081,val-23255,3,but now she is complainting of abdomen pain and her sgot level is also high.,,,0,False
+g082,val-20612,10,i was given medication through planned parenthood.,,,0,False
+g083,val-22326,6,a few weeks ago i was suffering from symptoms of ibs.,,,0,False
+g084,val-21475,3,9 which only lowered to 39 after panadol.,,,0,False
+g085,val-23462,2,now i am going to study in banglore .,,,0,False
+g086,val-20964,5,my periods are now 8 days overdue and i get cramps as if i am going to have periods but instead a thick white discharge occurs.,,,0,False
+g087,val-20853,13,i sprained my ankle now three weeks ago.,,,0,False
+g088,val-23764,6,i am amle and 40 years old.,,,0,False
+g089,val-22758,2,ma boyfriend rubbed his penis on my vagina after he came over me.,,,0,False
+g090,val-23478,3,fairly suddenly 2 3weeks i find that i have a very dry mouth especially at night and the edges of my tongue look red rough and irritated.,,,0,False
+g091,val-23511,0,what are the rashes near my child s anal area?,,,0,False
+g092,val-21116,2,she also started to forget things.,,,0,False
+g093,val-22618,9,can you tell me who to go to in the cincinnati or dayton area?,,,0,False
+g094,val-22439,3,can be extremely happy and the smallest thing sends me into a hateful rage.,,,0,False
+g095,val-21595,6,i have also put on weight around 20 kg more compared with 3 yrs back.,,,0,False
+g096,val-23143,0,what is the treatment for the mitral valve prolapse?,,,0,False
+g097,val-22769,1,any way to reduce it quickly?,,,0,False
+g098,val-22358,0,rashes on arms and chest small dots no itchiness burning sensation present.,,itching,0,True
+g099,val-20202,4,a lab report done in 1995 showed that my red blood cells had marked anisopoikilocytosis with elliptocytes.,,,0,False

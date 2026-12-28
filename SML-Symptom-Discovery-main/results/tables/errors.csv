@@ -1,0 +1,59 @@
+model,type,symptom,category,sentence
+context,fn,abdominal pain,surface_not_in_lexicon,it feels like severe gas pains but i feel tired and cold and have a headache.
+context,fn,chills,surface_not_in_lexicon,it feels like severe gas pains but i feel tired and cold and have a headache.
+context,fn,blurred vision,surface_not_in_lexicon,hello dr i am 27 year old man that has extreme fatigue weakness some blured vision on and off headaces on and off.
+context,fn,headache,surface_not_in_lexicon,hello dr i am 27 year old man that has extreme fatigue weakness some blured vision on and off headaces on and off.
+context,fn,back pain,affirmed_mention_missed,5 last night with headaches specifically at the back of my head checked my bp its 117/77 muscle aches lower back pains chills and also my eyes would hurt as well and there are times that my lower right body will hurt but only lasted a few seconds.
+context,fn,eye pain,surface_not_in_lexicon,5 last night with headaches specifically at the back of my head checked my bp its 117/77 muscle aches lower back pains chills and also my eyes would hurt as well and there are times that my lower right body will hurt but only lasted a few seconds.
+context,fn,memory loss,surface_not_in_lexicon,tingling in arms numbness in face and mouth chills anxiety clenching jaw tight head bad memory.
+context,fp,weakness,extra_mention,can appendicitis surgery cause weight loss weakness?
+context,fp,weight loss,extra_mention,can appendicitis surgery cause weight loss weakness?
+context,fn,hair loss,surface_not_in_lexicon,current problems are weight loss severe hair fall less appetite weakness not able to eat or smell non veg items no hunger.
+context,fn,loss of appetite,surface_not_in_lexicon,current problems are weight loss severe hair fall less appetite weakness not able to eat or smell non veg items no hunger.
+context,fn,loss of smell,surface_not_in_lexicon,current problems are weight loss severe hair fall less appetite weakness not able to eat or smell non veg items no hunger.
+context,fn,numbness,surface_not_in_lexicon,anxiety arm numnbness low blood pressure nausea fatigue.
+context,fn,cough,affirmed_mention_missed,i can t even laugh hard without having a coughing fit.
+context,fn,arm pain,surface_not_in_lexicon,time what is going on with mei have been having these really bad chest pains where it gets so unstable it makes it hard to breath it gives me these really bad headaches and back aches it makes my arms hurt and my body just feels so weak and not right .
+context,fn,back pain,affirmed_mention_missed,time what is going on with mei have been having these really bad chest pains where it gets so unstable it makes it hard to breath it gives me these really bad headaches and back aches it makes my arms hurt and my body just feels so weak and not right .
+context,fn,chest pain,affirmed_mention_missed,time what is going on with mei have been having these really bad chest pains where it gets so unstable it makes it hard to breath it gives me these really bad headaches and back aches it makes my arms hurt and my body just feels so weak and not right .
+context,fn,weakness,surface_not_in_lexicon,time what is going on with mei have been having these really bad chest pains where it gets so unstable it makes it hard to breath it gives me these really bad headaches and back aches it makes my arms hurt and my body just feels so weak and not right .
+context,fn,nasal congestion,surface_not_in_lexicon,i always have like a flu when iam home running nose and congested what could it be iam 31yrs and the problem is when get into some houses i get like a flu no temperature but sneezing and running nose or even if drink something cold what could it be
+context,fn,urinary frequency,surface_not_in_lexicon,my underwear keeps getting wet and i am not sure if it is just sweating from the anxiety or if i am having bladder problems becuase i need to urinate all the time.
+context,fn,blood in stool,surface_not_in_lexicon,one thing i was doing from last six months is regularly drinking 2 table spoon of fiber just before sleep because i had constipation issue and if i do not take this fiber i start having blood in stood.
+context,fn,dizziness,affirmed_mention_missed,light headedness blurry vision no concentration out of control actions shortness of breath.
+context,fn,shortness of breath,affirmed_mention_missed,light headedness blurry vision no concentration out of control actions shortness of breath.
+context,fn,ear pain,affirmed_mention_missed,bead stuck in 4 yr old ear and just got back from clinic nurses could not take it out tries tweezers alike and vaccum my child has got ear ache now but i ve been given a date on thursday to go see a specialist what should i do?
+context,fn,fatigue,surface_not_in_lexicon,i finished the antibiotics and i feel it is not completely gone as ow i have intense itching and a rash and i am still tired and a little weak.
+context,fn,weakness,surface_not_in_lexicon,i finished the antibiotics and i feel it is not completely gone as ow i have intense itching and a rash and i am still tired and a little weak.
+context,fn,unspecified pain,surface_not_in_lexicon,i am a rather nervous person with a history of anxiety but lately it is peen the pain that worries me.
+context,fn,fatigue,surface_not_in_lexicon,and these days i feel more sleepy lazy and got bad headache that dose not allow me to concentrate even for the simplest things!
+context,fp,dysuria,assertion_context,he drinks approximately six glasses of water daily with no other symptoms of cloudy urine or pain when urinating.
+context,fn,insomnia,surface_not_in_lexicon,hi my name i lisa and i would like to tell you some of my problems just for an opion if thats ok i get mood swings one minute im fine the next im i hear and see things that no one eles does i lose my temper easy i have really bad nreves i have anxiety im under a lot of stress i cant sleep at night at all i worry a lot.
+context,fn,depressed mood,surface_not_in_lexicon,insomnia extreme active periods and periods of no motivation to do anything.
+context,fn,dizziness,surface_not_in_lexicon,i am doing fine someday like a normal person but suddenly starts feeling something is rotating in the head but there is no headache .
+context,fn,numbness,affirmed_mention_missed,i fell twice iceskating and landed both timed in rear bruising my coccyx this was over 2 weeks ago anc it s not getting better and i have pins and needles in my fingers often?
+context,fn,depressed mood,affirmed_mention_missed,suffering from high bp 160/120 since 2 months i am taking bp medicines but there is no effect have depression issue plz guide me.
+context,fn,toothache,surface_not_in_lexicon,i thought maybe sinus problems but i am not having a headache or pressure other than in my teeth.
+context,fn,testicular pain,surface_not_in_lexicon,had seatbelt on so there are marks were the impact pulled on my lower stomach and i just noticed last night that i have dark bruising on the top and underneath my scrotum is sensitive and sore at touch.
+context,fn,joint pain,surface_not_in_lexicon,i get joint and muscle pain with positive ana test and normal esr and crp.
+context,fn,blurred vision,surface_not_in_lexicon,what causes dizziness and inability of eyes to focus?
+context,fn,blood in stool,surface_not_in_lexicon,hi doctor i have slight stomach pain and found blood stain in motion please help.
+context,fn,palpitations,surface_not_in_lexicon,after the second day in the morning i fainted and heartbeat were excessively fast along with muscle of all over body feeling warm.
+context,fn,unspecified pain,surface_not_in_lexicon,the pain is very severe and seems rather unpredictable but it does seem to be triggered by either over eating or anxiety.
+context,fp,confusion,extra_mention,i m confused as to which age i should be using.
+context,fn,abdominal pain,surface_not_in_lexicon,most of the time when i take an attack it feels like i have a golf ball on fire in my throat and i get severe chest pain upper abdomen and upper back.
+context,fn,back pain,surface_not_in_lexicon,most of the time when i take an attack it feels like i have a golf ball on fire in my throat and i get severe chest pain upper abdomen and upper back.
+context,fn,sore throat,surface_not_in_lexicon,most of the time when i take an attack it feels like i have a golf ball on fire in my throat and i get severe chest pain upper abdomen and upper back.
+context,fp,anxiety,extra_mention,putting me in harsher pain i wish he gave me anxiety pills or something anyway hit me up if u wanna know how i went
+context,fn,back pain,surface_not_in_lexicon,i have had severe lower chest pain that radiates to my ribs and back.
+context,fn,rib pain,surface_not_in_lexicon,i have had severe lower chest pain that radiates to my ribs and back.
+context,fn,rib pain,surface_not_in_lexicon,i have been having sever chest pain and under left ribs.
+context,fn,stomach burning,surface_not_in_lexicon,my job is standing all day and lifting i have started having extreme abdominal pain area started from the right side and is burning also.
+context,fn,abdominal pain,surface_not_in_lexicon,but now she is complainting of abdomen pain and her sgot level is also high.
+context,fn,fever,surface_not_in_lexicon,9 which only lowered to 39 after panadol.
+context,fn,menstrual pain,surface_not_in_lexicon,my periods are now 8 days overdue and i get cramps as if i am going to have periods but instead a thick white discharge occurs.
+context,fn,vaginal discharge,surface_not_in_lexicon,my periods are now 8 days overdue and i get cramps as if i am going to have periods but instead a thick white discharge occurs.
+context,fn,ankle pain,surface_not_in_lexicon,i sprained my ankle now three weeks ago.
+context,fn,rash,affirmed_mention_missed,what are the rashes near my child s anal area?
+context,fn,memory loss,surface_not_in_lexicon,she also started to forget things.
+context,fn,rash,affirmed_mention_missed,rashes on arms and chest small dots no itchiness burning sensation present.

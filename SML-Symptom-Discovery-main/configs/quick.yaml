@@ -1,0 +1,24 @@
+seed: 42
+dataset_name: OpenMed/MedDialog
+train_sample: 400
+val_sample: 100
+cache_dir: data/raw
+processed_dir: data/processed
+results_dir: results/quick
+lexicon_path: data/lexicon/symptoms.csv
+gold_path: data/gold/gold_sentences.csv
+pattern_judgments_path: data/gold/pattern_judgments.csv
+min_df: 4
+min_cooccur_doc: 2
+min_cooccur_sent: 2
+npmi_min: 0.05
+p_value_max: 0.05
+max_edges: 80
+negation_window: 6
+ml_max_features: 4000
+ml_min_positives: 4
+ml_max_sentences: 800
+negative_ratio: 1.5
+bootstrap_samples: 50
+top_n_plot: 12
+expansion_k: [5, 10]
